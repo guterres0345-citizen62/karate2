@@ -1,0 +1,23 @@
+CRITICAL - 2026-01-15 11:07:09 --> ErrorException: Undefined array key "id_fakuldade"
+[Method: GET, Route: faculdade]
+in APPPATH\Views\Faculdade\index.php on line 77.
+ 1 APPPATH\Views\Faculdade\index.php(77): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id_fakuldade"', 'C:\\xampp1\\htdocs\\webcs\\app\\Views\\Faculdade\\index.php', 77)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp1\\htdocs\\webcs\\app\\Views\\Faculdade\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('Faculdade/index', [], true)
+ 5 APPPATH\Controllers\Faculdade.php(12): view('Faculdade/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Faculdade->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Faculdade))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-01-15 11:13:36 --> ParseError: syntax error, unexpected identifier "CRUD"
+[Method: GET, Route: faculdade]
+in APPPATH\Config\Routes.php on line 21.
+ 1 SYSTEMPATH\CodeIgniter.php(821): CodeIgniter\Router\RouteCollection->loadRoutes()
+ 2 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(null)
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

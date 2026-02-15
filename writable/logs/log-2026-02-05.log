@@ -1,0 +1,140 @@
+DEBUG - 2026-02-05 00:02:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-02-05 03:51:14 --> ErrorException: Undefined variable $router
+[Method: GET, Route: /]
+in APPPATH\Config\Routes.php on line 60.
+ 1 APPPATH\Config\Routes.php(60): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $router', 'C:\\xampp\\htdocs\\karate\\app\\Config\\Routes.php', 60)
+ 2 SYSTEMPATH\Router\RouteCollection.php(339): require('C:\\xampp\\htdocs\\karate\\app\\Config\\Routes.php')
+ 3 SYSTEMPATH\CodeIgniter.php(821): CodeIgniter\Router\RouteCollection->loadRoutes()
+ 4 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(null)
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-05 03:56:07 --> ErrorException: require_once(models/Atleta.php): Failed to open stream: No such file or directory
+[Method: GET, Route: user/dojo]
+in APPPATH\Controllers\UserController.php on line 2.
+ 1 APPPATH\Controllers\UserController.php(2): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require_once(models/Atleta.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\karate\\app\\Controllers\\UserController.php', 2)
+ 2 APPPATH\Controllers\UserController.php(2): require_once()
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(315): include_once('C:\\xampp\\htdocs\\karate\\app\\Controllers\\UserController.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\karate\\app\\Controllers\\UserController.php')
+ 5 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\UserController')
+ 6 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\UserController')
+ 7 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\UserController', true)
+ 8 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-05 04:03:25 --> Error: Class "App\Models\Dojo" not found
+[Method: GET, Route: user/dojo]
+in APPPATH\Controllers\UserController.php on line 22.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\UserController->dojoIndex()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\UserController))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-05 04:09:26 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\DojoModel::getAllWithJoin
+[Method: GET, Route: user/dojo]
+in SYSTEMPATH\Model.php on line 927.
+ 1 APPPATH\Controllers\UserController.php(23): CodeIgniter\Model->__call('getAllWithJoin', [])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\UserController->dojoIndex()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\UserController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-05 04:10:08 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\AtletaModel::getAllWithJoin
+[Method: GET, Route: user/atleta]
+in SYSTEMPATH\Model.php on line 927.
+ 1 APPPATH\Controllers\UserController.php(16): CodeIgniter\Model->__call('getAllWithJoin', [])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\UserController->atletaIndex()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\UserController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-05 04:10:18 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\CompetisaunModel::getAllWithJoin
+[Method: GET, Route: user/competisaun]
+in SYSTEMPATH\Model.php on line 927.
+ 1 APPPATH\Controllers\UserController.php(37): CodeIgniter\Model->__call('getAllWithJoin', [])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\UserController->competisaunIndex()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\UserController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-05 04:14:42 --> ErrorException: Undefined variable $data
+[Method: GET, Route: user/dojo]
+in APPPATH\Views\user\dojo_index.php on line 4.
+ 1 APPPATH\Views\user\dojo_index.php(4): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $data', 'C:\\xampp\\htdocs\\karate\\app\\Views\\user\\dojo_index.php', 4)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\karate\\app\\Views\\user\\dojo_index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('user/dojo_index', [], true)
+ 5 APPPATH\Controllers\UserController.php(26): view('user/dojo_index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\UserController->dojoIndex()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\UserController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-05 04:14:56 --> ErrorException: Undefined variable $data
+[Method: GET, Route: user/atleta]
+in APPPATH\Views\user\atleta_index.php on line 4.
+ 1 APPPATH\Views\user\atleta_index.php(4): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $data', 'C:\\xampp\\htdocs\\karate\\app\\Views\\user\\atleta_index.php', 4)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\karate\\app\\Views\\user\\atleta_index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('user/atleta_index', [], true)
+ 5 APPPATH\Controllers\UserController.php(18): view('user/atleta_index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\UserController->atletaIndex()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\UserController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-05 04:15:07 --> ErrorException: Undefined variable $data
+[Method: GET, Route: user/treinador]
+in APPPATH\Views\user\treinador_index.php on line 4.
+ 1 APPPATH\Views\user\treinador_index.php(4): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $data', 'C:\\xampp\\htdocs\\karate\\app\\Views\\user\\treinador_index.php', 4)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\karate\\app\\Views\\user\\treinador_index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('user/treinador_index', [], true)
+ 5 APPPATH\Controllers\UserController.php(34): view('user/treinador_index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\UserController->treinadorIndex()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\UserController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-05 04:15:17 --> ErrorException: Undefined variable $data
+[Method: GET, Route: user/competisaun]
+in APPPATH\Views\user\competisaun_index.php on line 4.
+ 1 APPPATH\Views\user\competisaun_index.php(4): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $data', 'C:\\xampp\\htdocs\\karate\\app\\Views\\user\\competisaun_index.php', 4)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\karate\\app\\Views\\user\\competisaun_index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('user/competisaun_index', [], true)
+ 5 APPPATH\Controllers\UserController.php(42): view('user/competisaun_index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\UserController->competisaunIndex()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\UserController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-05 04:37:25 --> ErrorException: Undefined array key "id_participacao"
+[Method: GET, Route: user/participacao]
+in APPPATH\Views\user\participacao_index.php on line 34.
+ 1 APPPATH\Views\user\participacao_index.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id_participacao"', 'C:\\xampp\\htdocs\\karate\\app\\Views\\user\\participacao_index.php', 34)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\karate\\app\\Views\\user\\participacao_index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('user/participacao_index', [], true)
+ 5 APPPATH\Controllers\UserController.php(50): view('user/participacao_index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\UserController->participacaoIndex()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\UserController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-05 04:53:57 --> ErrorException: Out of memory (allocated 4194304 bytes) (tried to allocate 167936 bytes)
+[Method: GET, Route: /]
+in SYSTEMPATH\Debug\Toolbar\Collectors\History.php on line 88.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()

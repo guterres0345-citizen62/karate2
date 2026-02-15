@@ -1,0 +1,164 @@
+CRITICAL - 2026-02-10 00:58:20 --> ErrorException: Undefined variable $atleta
+[Method: GET, Route: /]
+in APPPATH\Views\dashboard.php on line 456.
+ 1 APPPATH\Views\dashboard.php(456): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $atleta', 'C:\\xampp\\htdocs\\karate\\app\\Views\\dashboard.php', 456)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\karate\\app\\Views\\dashboard.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('dashboard', [], true)
+ 5 APPPATH\Controllers\Dashboard.php(9): view('dashboard')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Dashboard->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-10 01:43:29 --> ErrorException: Undefined variable $atletalup
+[Method: GET, Route: /]
+in APPPATH\Views\dashboard.php on line 429.
+ 1 APPPATH\Views\dashboard.php(429): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $atletalup', 'C:\\xampp\\htdocs\\karate\\app\\Views\\dashboard.php', 429)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\karate\\app\\Views\\dashboard.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('dashboard', [], true)
+ 5 APPPATH\Controllers\Dashboard.php(9): view('dashboard')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Dashboard->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-10 02:29:37 --> ErrorException: Declaration of App\Models\AtletaModel::save() must be compatible with CodeIgniter\BaseModel::save($row): bool
+[Method: GET, Route: atleta]
+in APPPATH\Models\AtletaModel.php on line 38.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-02-10 02:30:01 --> ErrorException: Declaration of App\Models\AtletaModel::save() must be compatible with CodeIgniter\BaseModel::save($row): bool
+[Method: GET, Route: atleta]
+in APPPATH\Models\AtletaModel.php on line 38.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-02-10 02:30:03 --> ErrorException: Declaration of App\Models\AtletaModel::save() must be compatible with CodeIgniter\BaseModel::save($row): bool
+[Method: GET, Route: atleta]
+in APPPATH\Models\AtletaModel.php on line 38.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-02-10 02:30:04 --> ErrorException: Declaration of App\Models\AtletaModel::save() must be compatible with CodeIgniter\BaseModel::save($row): bool
+[Method: GET, Route: atleta]
+in APPPATH\Models\AtletaModel.php on line 38.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-02-10 02:30:09 --> ErrorException: Declaration of App\Models\AtletaModel::save() must be compatible with CodeIgniter\BaseModel::save($row): bool
+[Method: GET, Route: atleta]
+in APPPATH\Models\AtletaModel.php on line 38.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-02-10 02:30:36 --> ErrorException: Declaration of App\Models\AtletaModel::save() must be compatible with CodeIgniter\BaseModel::save($row): bool
+[Method: GET, Route: atleta]
+in APPPATH\Models\AtletaModel.php on line 38.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-02-10 02:30:37 --> ErrorException: Declaration of App\Models\AtletaModel::save() must be compatible with CodeIgniter\BaseModel::save($row): bool
+[Method: GET, Route: atleta]
+in APPPATH\Models\AtletaModel.php on line 38.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-02-10 02:30:38 --> ErrorException: Declaration of App\Models\AtletaModel::save() must be compatible with CodeIgniter\BaseModel::save($row): bool
+[Method: GET, Route: atleta]
+in APPPATH\Models\AtletaModel.php on line 38.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-02-10 02:30:59 --> ErrorException: Declaration of App\Models\AtletaModel::save() must be compatible with CodeIgniter\BaseModel::save($row): bool
+[Method: GET, Route: atleta]
+in APPPATH\Models\AtletaModel.php on line 38.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+ERROR - 2026-02-10 12:37:23 --> Error connecting to the database: mysqli_sql_exception: Host 'localhost' is not allowed to connect to this MariaDB server in C:\xampp\htdocs\karate\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\karate\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'karate', 3306, '', 0)
+#1 C:\xampp\htdocs\karate\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\karate\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\karate\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\karate\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\karate\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\karate\app\Controllers\Dojo.php(17): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\karate\system\CodeIgniter.php(933): App\Controllers\Dojo->index()
+#8 C:\xampp\htdocs\karate\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dojo))
+#9 C:\xampp\htdocs\karate\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\karate\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\karate\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\karate\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Host 'localhost' is not allowed to connect to this MariaDB server in C:\xampp\htdocs\karate\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp\htdocs\karate\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\karate\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\karate\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xampp\htdocs\karate\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\karate\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xampp\htdocs\karate\app\Controllers\Dojo.php(17): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp\htdocs\karate\system\CodeIgniter.php(933): App\Controllers\Dojo->index()
+#7 C:\xampp\htdocs\karate\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dojo))
+#8 C:\xampp\htdocs\karate\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\karate\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\karate\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\karate\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2026-02-10 12:37:23 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Host 'localhost' is not allowed to connect to this MariaDB server
+[Method: GET, Route: dojo]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `dojo`', [], false)
+ 3 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\Dojo.php(17): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Dojo->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dojo))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-02-10 12:38:16 --> Error connecting to the database: mysqli_sql_exception: Host 'localhost' is not allowed to connect to this MariaDB server in C:\xampp\htdocs\karate\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\karate\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'karate', 3306, '', 0)
+#1 C:\xampp\htdocs\karate\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\karate\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\karate\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `atleta`...', Array, false)
+#4 C:\xampp\htdocs\karate\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\karate\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\karate\app\Models\AtletaModel.php(26): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\karate\app\Controllers\Atleta.php(19): App\Models\AtletaModel->getAtleta()
+#8 C:\xampp\htdocs\karate\system\CodeIgniter.php(933): App\Controllers\Atleta->index()
+#9 C:\xampp\htdocs\karate\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Atleta))
+#10 C:\xampp\htdocs\karate\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\karate\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\karate\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\xampp\htdocs\karate\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Host 'localhost' is not allowed to connect to this MariaDB server in C:\xampp\htdocs\karate\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp\htdocs\karate\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\karate\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\karate\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `atleta`...', Array, false)
+#3 C:\xampp\htdocs\karate\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\karate\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xampp\htdocs\karate\app\Models\AtletaModel.php(26): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp\htdocs\karate\app\Controllers\Atleta.php(19): App\Models\AtletaModel->getAtleta()
+#7 C:\xampp\htdocs\karate\system\CodeIgniter.php(933): App\Controllers\Atleta->index()
+#8 C:\xampp\htdocs\karate\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Atleta))
+#9 C:\xampp\htdocs\karate\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\karate\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\karate\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\karate\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+CRITICAL - 2026-02-10 12:38:16 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Host 'localhost' is not allowed to connect to this MariaDB server
+[Method: GET, Route: atleta]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `atleta`.*, `dojo`.`naran_dojo`
+FROM `atleta`
+JOIN `dojo` ON `dojo`.`id_dojo` = `atleta`.`id_dojo`', [], false)
+ 3 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Models\AtletaModel.php(26): CodeIgniter\BaseModel->findAll()
+ 6 APPPATH\Controllers\Atleta.php(19): App\Models\AtletaModel->getAtleta()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Atleta->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Atleta))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
